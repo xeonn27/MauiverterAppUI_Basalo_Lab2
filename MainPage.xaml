@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiverterAppUI_Basalo_Lab2.MainPage"
+             BackgroundColor="#1E1E1E"
+             NavigationPage.HasNavigationBar="False">
+
+    <ContentPage.Resources>
+        <Style x:Key="TileStyle" TargetType="Frame">
+            <Setter Property="BackgroundColor" Value="#2e2e2e" />
+            <Setter Property="CornerRadius" Value="5" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="HasShadow" Value="False" />
+            <Setter Property="BorderColor" Value="Transparent" />
+        </Style>
+    </ContentPage.Resources>
+
+    <Grid RowDefinitions="Auto, *">
+
+        <Frame Grid.Row="0" BackgroundColor="#512BD4" CornerRadius="0" Padding="15">
+            <Label Text="- MAUIVERTER -" 
+                   TextColor="White" 
+                   FontSize="20" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center" />
+        </Frame>
+
+        <Grid Grid.Row="1" 
+              RowDefinitions="*,*,*" 
+              ColumnDefinitions="*,*,*" 
+              Padding="10" 
+              RowSpacing="5" 
+              ColumnSpacing="5">
+
+            <Frame Grid.Row="0" Grid.Column="0" Style="{StaticResource TileStyle}">
+                <Frame.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnMenuTapped" CommandParameter="Information" />
+                </Frame.GestureRecognizers>
+                <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="10">
+                    <Image Source="information.png" HeightRequest="50" WidthRequest="50" />
+                    <Label Text="Information" TextColor="White" HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Grid.Row="0" Grid.Column="1" Style="{StaticResource TileStyle}">
+                <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="10">
+                    <Image Source="volume.png" HeightRequest="50" WidthRequest="50" />
+                    <Label Text="Volume" TextColor="White" HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Grid.Row="0" Grid.Column="2" Style="{StaticResource TileStyle}">
+                <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="10">
+                    <Image Source="length.png" HeightRequest="50" WidthRequest="50" />
+                    <Label Text="Length" TextColor="White" HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Grid.Row="1" Grid.Column="0" Style="{StaticResource TileStyle}">
+                <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="10">
+                    <Image Source="mass.png" HeightRequest="50" WidthRequest="50" />
+                    <Label Text="Mass" TextColor="White" HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Grid.Row="1" Grid.Column="1" Style="{StaticResource TileStyle}">
+                <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="10">
+                    <Image Source="temperature.png" HeightRequest="50" WidthRequest="50" />
+                    <Label Text="Temperature" TextColor="White" HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Grid.Row="1" Grid.Column="2" Style="{StaticResource TileStyle}">
+                <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="10">
+                    <Image Source="energy.png" HeightRequest="50" WidthRequest="50" />
+                    <Label Text="Energy" TextColor="White" HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Grid.Row="2" Grid.Column="0" Style="{StaticResource TileStyle}">
+                <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="10">
+                    <Image Source="area.png" HeightRequest="50" WidthRequest="50" />
+                    <Label Text="Area" TextColor="White" HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Grid.Row="2" Grid.Column="1" Style="{StaticResource TileStyle}">
+                <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="10">
+                    <Image Source="speed.png" HeightRequest="50" WidthRequest="50" />
+                    <Label Text="Speed" TextColor="White" HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Grid.Row="2" Grid.Column="2" Style="{StaticResource TileStyle}">
+                <VerticalStackLayout VerticalOptions="Center" HorizontalOptions="Center" Spacing="10">
+                    <Image Source="duration.png" HeightRequest="50" WidthRequest="50" />
+                    <Label Text="Duration" TextColor="White" HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+        </Grid>
+    </Grid>
+</ContentPage>

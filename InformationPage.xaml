@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiverterAppUI_Basalo_Lab2.InformationPage"
+            BackgroundColor="#2e2e2e">
+
+    <VerticalStackLayout Spacing="20" Padding="30" VerticalOptions="Center">
+
+        <Label Text="Value" TextColor="White" />
+        <Entry x:Name="InputEntry"
+               Placeholder="0"
+               Keyboard="Numeric"
+               TextColor="White"
+               FontSize="32"
+               TextChanged="OnConversionChanged" />
+
+        <Label Text="From" TextColor="White" />
+        <Picker x:Name="FromPicker"
+                TextColor="White"
+                Title="Select Unit"
+                SelectedIndexChanged="OnConversionChanged">
+            <Picker.ItemsSource>
+                <x:Array Type="{x:Type x:String}">
+                    <x:String>Bit</x:String>
+                    <x:String>Byte</x:String>
+                    <x:String>Kilobyte</x:String>
+                    <x:String>Megabyte</x:String>
+                    <x:String>Gigabyte</x:String>
+                </x:Array>
+            </Picker.ItemsSource>
+        </Picker>
+
+        <Label Text="Result" TextColor="White" />
+        <Label x:Name="ResultLabel"
+               Text="0"
+               TextColor="White"
+               FontSize="48"
+               FontAttributes="Bold" />
+
+        <Label Text="To" TextColor="White" />
+        <Picker x:Name="ToPicker"
+                TextColor="White"
+                Title="Select Unit"
+                SelectedIndexChanged="OnConversionChanged">
+            <Picker.ItemsSource>
+                <x:Array Type="{x:Type x:String}">
+                    <x:String>Bit</x:String>
+                    <x:String>Byte</x:String>
+                    <x:String>Kilobyte</x:String>
+                    <x:String>Megabyte</x:String>
+                    <x:String>Gigabyte</x:String>
+                </x:Array>
+            </Picker.ItemsSource>
+        </Picker>
+
+    </VerticalStackLayout>
+</ContentPage>
